@@ -1,0 +1,4 @@
+# Droits / Rights
+Le code original de ce dépôt est proposé sous GPL-3.0-or-later. Cette licence ne couvre pas les œuvres exposées, cartels, photographies de tiers, captations, voix de synthèse, modèles, verbatims, rapports ou documents de conférence. Les originaux et contenus documentaires sont conservés dans `private/` et exclus de Git. Toute publication séparée exige vérification des droits, des autorisations et du consentement; aucune licence de contenu de tiers n’est accordée ici.
+
+The original code is licensed under GPL-3.0-or-later. This does not license exhibited artworks, labels, third-party photographs, recordings, synthetic voices, models, transcripts, reports or conference documents. Original media and documentary content stay in ignored `private/`. Review rights and consent before any separate publication.

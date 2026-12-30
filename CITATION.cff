@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Citer le code / Cite this software."
+title: "Quête de sens"
+authors:
+  - family-names: "Prud’Homme"
+    given-names: Steve
+version: 0.1.0
+date-released: 2026-12-30
+license: GPL-3.0-or-later

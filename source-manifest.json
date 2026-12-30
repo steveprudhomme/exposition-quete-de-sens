@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "title": "Quête de sens",
+  "date": "2026-12-05",
+  "files": [
+    {
+      "filename": "Quete-de-sens-Projet-complet.zip",
+      "bytes": 28263212,
+      "sha256": "184e28604521c159a0b474fed32f0e899fd6ace2118f98ac0850e488978787d5",
+      "library_version": "3"
+    }
+  ],
+  "primary_archive": "Quete-de-sens-Projet-complet.zip",
+  "entrypoint": "visite.py"
+}
